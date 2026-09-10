@@ -71,10 +71,10 @@ export const businessCategories = [
 ];
 
 export const socialProfiles = [
-  { name: 'Rajahmundry Radio', detail: 'Rajahmundry place news and updates', url: 'https://www.instagram.com/rajahmundry_radio', image: '/social-profiles/rajahmundry-radio.svg' },
-  { name: 'Magna Hospital', detail: 'A reputed mother and child hospital', url: 'https://www.instagram.com/dr.parvatha_vardhini_chandana', image: '/social-profiles/magna-hospital.svg' },
-  { name: 'Srikanya Restaurant', detail: 'A reputed restaurant with a Godavari view', url: 'https://www.instagram.com/srikanyagrandrjy', image: '/social-profiles/srikanya-restaurant.svg' },
-  { name: 'Prakruthi Dairy', detail: 'Milk products and sweets showroom', url: 'https://www.instagram.com/prakruthidairy', image: '/social-profiles/prakruthi-dairy.svg' },
+  { name: 'Rajahmundry Radio', detail: 'Rajahmundry place news and updates', url: 'https://www.instagram.com/rajahmundry_radio', image: '/social-profiles/rajahmundry-radio.jpg' },
+  { name: 'Magna Hospital', detail: 'A reputed mother and child hospital', url: 'https://www.instagram.com/dr.parvatha_vardhini_chandana', image: '/social-profiles/magna-hospital.jpg' },
+  { name: 'Srikanya Restaurant', detail: 'A reputed restaurant with a Godavari view', url: 'https://www.instagram.com/srikanyagrandrjy', image: '/social-profiles/srikanya-restaurant.jpg' },
+  { name: 'Prakruthi Dairy', detail: 'Milk products and sweets showroom', url: 'https://www.instagram.com/prakruthidairy', image: '/social-profiles/prakruthi-dairy.jpg' },
 ];
 
 export const microTasks = [
