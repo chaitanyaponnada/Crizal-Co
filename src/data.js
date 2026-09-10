@@ -1,79 +1,128 @@
-export const services = [
+export const eventCategories = [
   {
-    title: 'Web Application Development',
-    description: 'Fast, modern, responsive websites tailored to your business.',
-    detail: 'Built with clean structure, performance, and smooth interactions.',
-    icon: 'code',
+    title: 'Weddings',
+    description: 'Reels and short-form edits that turn your celebration into a story people replay.',
+    image: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85',
   },
   {
-    title: 'Cloud Deployment',
-    description: 'Reliable hosting and smooth deployment of your applications.',
-    detail: 'Production-ready delivery with dependable hosting workflows.',
-    icon: 'cloud',
+    title: 'Birthdays',
+    description: 'Fast, energetic birthday reels made for memories, sharing and social feeds.',
+    image: 'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1200&q=85',
   },
   {
-    title: 'Content Handling & Social Media',
-    description: 'We create reels, posts, and manage your social media accounts.',
-    detail: 'Consistent content designed to grow your brand presence.',
-    icon: 'content',
+    title: 'Engagements',
+    description: 'Elegant engagement edits that capture the feeling before, during and after the moment.',
+    image: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1200&q=85',
   },
   {
-    title: 'Website Maintenance',
-    description: 'Regular updates, performance optimization, and support.',
-    detail: 'Reliable ongoing maintenance that keeps your site polished.',
-    icon: 'spark',
+    title: 'Anniversaries',
+    description: 'Warm anniversary reels that bring the story and the details back to life.',
+    image: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=85',
+  },
+  {
+    title: 'Corporate',
+    description: 'Clean, on-brand event reels for launches, conferences and team celebrations.',
+    image: 'https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=1200&q=85',
+  },
+  {
+    title: 'College & Cultural',
+    description: 'High-energy college and cultural event edits built for instant sharing.',
+    image: 'https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1200&q=85',
+  },
+  {
+    title: 'Private Parties',
+    description: 'Party reels with rhythm, atmosphere and the details your guests remember.',
+    image: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1200&q=85',
+  },
+  {
+    title: 'Custom Events',
+    description: 'Have a different event in mind? We will shape the reel style around it.',
+    image: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1200&q=85',
   },
 ];
 
-export const whyChooseUs = [
-  {
-    title: 'Fast Delivery (24 Hours)',
-    description: 'Launch quickly with premium execution and lightning-fast turnaround.',
-    icon: 'lightning',
-  },
-  {
-    title: 'Business-Focused Design',
-    description: 'Every screen is aligned with your goals and audience behavior.',
-    icon: 'target',
-  },
-  {
-    title: 'Content + Website in One Place',
-    description: 'Design, development, and social content managed as one system.',
-    icon: 'device',
-  },
-  {
-    title: 'Modern Scalable Systems',
-    description: 'Flexible foundations that can grow with your business.',
-    icon: 'cloud',
-  },
+export const creativeServices = [
+  { number: '01', title: 'Invitation Reels', detail: 'Wedding, birthday, engagement, anniversary, party and event invitation reels in your style.', icon: 'mail' },
+  { number: '02', title: 'Event Reels', detail: 'Polished short-form edits from weddings, birthdays, parties and every kind of celebration.', icon: 'film' },
+  { number: '03', title: 'Personal & Brand Reels', detail: 'Promotional reels for creators, professionals, products, launches and personal brands.', icon: 'spark' },
+  { number: '04', title: 'Social Media Handling', detail: 'Regular reels, posts and promotional content for businesses that want to stay visible.', icon: 'camera' },
+];
+
+export const marketingServices = [
+  'Invitation reel creation',
+  'Event teaser reels',
+  'Personal brand promotion',
+  'Product and service reels',
+  'Instagram and WhatsApp formats',
+  'Captions and cover frames',
+  'Monthly social media handling',
+  'Posting-ready delivery',
+];
+
+export const businessCategories = [
+  'Clothing showrooms',
+  'Restaurants and cafés',
+  'Salons and beauty studios',
+  'Boutiques and jewellery stores',
+  'Gyms and fitness studios',
+  'Bakeries and food brands',
+  'Real estate and local services',
+  'Creators, artists and professionals',
+];
+
+export const microTasks = [
+  'One wedding reel',
+  'One birthday reel',
+  'A party highlight',
+  'An engagement teaser',
+  'A corporate event reel',
+  'A college fest reel',
+  'Instagram-ready editing',
+  'A custom reel request',
 ];
 
 export const processSteps = [
-  {
-    step: '1',
-    title: 'Understand Your Needs',
-    description: 'We map your business goals, audience, and launch priorities.',
-  },
-  {
-    step: '2',
-    title: 'Design & Develop',
-    description: 'We craft a modern website experience with clean structure.',
-  },
-  {
-    step: '3',
-    title: 'Deliver Within 24 Hours ⚡',
-    description: 'You receive a launch-ready website quickly and professionally.',
-  },
-  {
-    step: '4',
-    title: 'Support & Grow',
-    description: 'We maintain the site and content so visibility keeps improving.',
-  },
+  { number: '01', title: 'Send the Story', description: 'Tell us the event, mood, platform and the footage you have.' },
+  { number: '02', title: 'Choose the Feel', description: 'We align on pacing, references, music direction and delivery needs.' },
+  { number: '03', title: 'We Edit', description: 'We shape your footage into a polished, engaging short-form reel.' },
+  { number: '04', title: 'Review', description: 'You share notes and we refine the cut so it feels right.' },
+  { number: '05', title: 'Share the Moment', description: 'You receive a posting-ready reel made to keep the event alive.' },
 ];
 
-export const results = [
-  'Strong online presence',
-  'Consistent social media growth',
-  'More customer engagement',
-  'Faster visibility',
+export const reasons = [
+  { number: '01', title: 'Every Event', description: 'Weddings, birthdays, parties, college events and corporate moments.' },
+  { number: '02', title: 'One Reel or Many', description: 'Send one requirement or build a complete reel set for the event.' },
+  { number: '03', title: 'Story First', description: 'We edit for feeling, rhythm and the details people want to remember.' },
+  { number: '04', title: 'Social-Ready', description: 'Cuts are shaped for short-form viewing and easy sharing.' },
+  { number: '05', title: 'Clear Process', description: 'Simple communication from footage handoff to final export.' },
+  { number: '06', title: 'Built Around You', description: 'Your footage, your event, your mood and your platform.' },
+];
+
+export const moments = [
+  { title: 'Weddings', label: 'Visual direction', image: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1200&q=85' },
+  { title: 'Celebrations', label: 'Visual direction', image: 'https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=1200&q=85' },
+  { title: 'Creative Work', label: 'Visual direction', image: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1200&q=85' },
+];
+
+export const inquiryOptions = [
+  'Invitation Reel',
+  'Event Reel',
+  'Personal Promotion Reel',
+  'Brand Promotion Reel',
+  'Social Media Handling',
+  'Wedding / Marriage',
+  'Birthday',
+  'Engagement',
+  'Anniversary',
+  'Corporate Event',
+  'Party',
+  'Wedding Invitation Reel',
+  'Birthday Invitation Reel',
+  'Engagement Invitation Reel',
+  'Party Reel',
+  'Corporate Promotion Reel',
+  'Business Social Media',
+  'Product / Service Promotion',
+  'Monthly Content Handling',
+  'Other Requirement',
 ];

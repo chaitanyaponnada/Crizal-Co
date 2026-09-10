@@ -1,0 +1,305 @@
+CRIZAL & CO. PROJECT CONTEXT
+============================
+
+Project identity
+----------------
+CRIZAL & Co. is a premium single-page event-reel editing website. It handles reels and short-form event stories for weddings, birthdays, engagements, anniversaries, parties, corporate events, college events, cultural events and other celebrations.
+
+Central message:
+Whatever the event, CRIZAL & Co. can turn the footage into a reel worth replaying.
+
+Brand direction:
+Premium, creative, modern, emotional, energetic, trustworthy, human, flexible and approachable. The site must feel like a specialist event-reel studio, never like an event planner, SaaS product, cloud software company, IT consultancy or generic digital agency.
+
+Repository
+----------
+GitHub: https://github.com/chaitanyaponnada/Crizal-Co.git
+Branch: main
+Author: Chaitanya Ponnada
+
+Technology
+----------
+- React 18.3.1
+- React DOM 18.3.1
+- Vite 5.4.8
+- Tailwind CSS 3.4.13
+- Framer Motion 11.11.11
+- JavaScript and JSX
+- Custom inline SVG icons
+- Formspree contact submission
+- No backend, database, authentication, CMS or React Router
+
+Commands
+--------
+npm install
+npm run dev
+npm run build
+npm run preview
+
+The npm scripts use node ./node_modules/vite/bin/vite.js because the Windows project path contains an ampersand. Default local URL: http://localhost:5173/
+
+Architecture
+------------
+The app is a single-page site. src/main.jsx renders App.jsx. App.jsx owns theme state, scroll state, mobile navigation state and page order.
+
+Page order:
+1. Navbar
+2. Hero
+3. BrandIntro
+4. Services
+5. CreativeServices
+6. DigitalMarketing (reel delivery section)
+7. MicroTasks
+8. EventCategories
+9. Process
+10. Moments
+11. WhyChooseUs
+12. CTA
+13. Contact
+14. Footer
+
+Files
+-----
+index.html: metadata, title, description, Open Graph tags and font imports
+src/main.jsx: React entry point
+src/App.jsx: global state and page composition
+src/data.js: event, service, marketing, micro-task, process, reasons, moments and inquiry data
+src/index.css: design tokens, responsive layout and shared component styles
+src/components/Navbar.jsx: responsive navigation and mobile drawer
+src/components/Hero.jsx: cinematic event hero
+src/components/BrandIntro.jsx: Events + Creativity + Digital introduction
+src/components/Services.jsx: event service overview
+src/components/CreativeServices.jsx: video, graphics, invitations and social content
+src/components/DigitalMarketing.jsx: event promotion and marketing list
+src/components/MicroTasks.jsx: individual small requirements section
+src/components/EventCategories.jsx: event category image grid
+src/components/Process.jsx: five-step event workflow
+src/components/Moments.jsx: visual portfolio/moments placeholder architecture
+src/components/WhyChooseUs.jsx: reasons to choose CRIZAL & Co.
+src/components/CTA.jsx: pre-contact conversion section
+src/components/Contact.jsx: event inquiry form with Formspree
+src/components/Footer.jsx: final navigation and brand footer
+src/components/SectionHeading.jsx: shared eyebrow/heading/copy component
+src/components/Icons.jsx: custom inline SVG icons
+
+Design system
+-------------
+The old blue cloud/software theme was removed. The current palette uses:
+- --bg: page background
+- --paper: warm paper surface
+- --ivory: warm light surface
+- --charcoal: near-black charcoal
+- --ink: primary text
+- --muted: secondary text
+- --wine: restrained burgundy accent
+- --gold: champagne accent
+- --line: soft neutral border
+
+Typography:
+- Playfair Display for emotional/editorial headings
+- DM Sans for body text, labels and controls
+- Small uppercase tracked eyebrow labels
+- Large serif headings with restrained italic accents
+
+Visual language:
+- Cinematic image-led hero
+- Editorial asymmetry and generous spacing
+- Warm ivory, charcoal, burgundy and champagne
+- Restrained borders instead of SaaS card grids
+- Framer Motion reveal animations
+- Real image URLs are visual placeholders and are not presented as claimed CRIZAL client work
+
+Theme
+-----
+Light and dark themes are retained. The theme is stored in localStorage under crizal-theme and applied by toggling the dark class on document.documentElement. Future changes must preserve readable contrast in both themes.
+
+Navigation
+----------
+Desktop links:
+- Home -> #home
+- Events -> #events
+- Services -> #creative
+- Moments -> #moments
+- Contact -> #contact
+
+Desktop navbar is fixed at the top and gains a translucent blurred treatment after scrolling. Mobile shows the brand, theme control and an accessible hamburger button. The mobile navigation opens an animated dark drawer with numbered links. Menu buttons include aria-expanded, aria-controls and accessible labels.
+
+Hero
+----
+Heading: We create moments worth remembering.
+Supporting copy explains weddings, birthdays, corporate events and creative productions.
+Primary CTA: Plan your event -> #contact
+Secondary CTA: Explore what we do -> #creative
+The hero uses a cinematic celebration venue image, readable dark overlay, large serif heading and gold italic emphasis.
+
+Brand introduction
+------------------
+Heading: More than event management.
+Message: CRIZAL & Co. helps plan, create, promote and execute an event from the first invitation to the final reel.
+Keywords: Events, Creativity, Digital.
+
+Event reel categories
+---------------------
+Reels are offered for:
+- Weddings
+- Birthdays
+- Engagements
+- Anniversaries
+- Corporate
+- College & Cultural
+- Private Parties
+- Custom Events
+
+Cards use image-led editorial tiles with descriptions. Image data is in eventCategories in src/data.js. The images are visual placeholders and are not claimed client work.
+
+Reel services
+-------------
+The only business offer is event-reel and short-form video handling:
+- Event Reel Editing
+- Wedding & Engagement Reels
+- Birthday & Party Reels
+- Corporate & Event Reels
+
+The site should not imply that CRIZAL & Co. plans events, manages vendors, designs invitations, creates posters or provides general digital marketing as separate services.
+
+Reel delivery
+-------------
+The former marketing section now explains how finished reels receive a second life through Instagram, WhatsApp and stories. It covers reel selection and planning, platform formatting, teaser edits, captions and cover frames, posting-ready delivery, reel promotion guidance and post-event content flow. These are part of the reel service, not separate marketing retainers.
+
+Micro reel tasks
+----------------
+This section is required and must remain prominent. Visitors can hire CRIZAL & Co. for one focused reel rather than a full package.
+
+Examples:
+- One wedding reel
+- One birthday reel
+- A party highlight
+- An engagement teaser
+- A corporate event reel
+- A college fest reel
+- Instagram-ready editing
+- A custom reel request
+
+CTA: Get one reel done.
+
+Process
+-------
+Five steps:
+01 Send the Story: Tell us the event, mood, platform and footage you have.
+02 Choose the Feel: Align on pacing, references, music direction and delivery needs.
+03 We Edit: Shape the footage into a polished short-form reel.
+04 Review: Share notes and refine the cut.
+05 Share the Moment: Receive a posting-ready reel made to keep the event alive.
+
+Moments / portfolio
+-------------------
+Moments is an image-led portfolio architecture for future real work. It includes Weddings, Celebrations and Creative Work. Current images are visual placeholders only and must not be described as actual client projects. Do not invent client names, stats, testimonials, awards or claims.
+
+Why choose us
+-------------
+- Every Event: Weddings, birthdays, parties, college events and corporate moments.
+- One Reel or Many: Send one requirement or build a complete reel set.
+- Story First: Edit for feeling, rhythm and memorable details.
+- Social-Ready: Cuts are shaped for short-form viewing and sharing.
+- Clear Process: Simple communication from footage handoff to final export.
+- Built Around You: Your footage, event, mood and platform.
+
+CTA
+---
+Heading: Have a reel in mind?
+Copy invites wedding, birthday, party, college and corporate event footage.
+Button: Request a reel -> #contact
+
+Contact reel inquiry form
+-------------------------
+Contact.jsx is a reel inquiry form, not an event-planning or generic software contact form.
+
+Fields:
+- Name: required text input, name=name
+- Phone number: required tel input, name=phone
+- Email: required email input, name=email
+- Event type: select input, name=eventType
+- Event date: date input, name=eventDate
+- Event location: text input, name=eventLocation
+- Choose your reel: checkbox group, name=requirements
+- Tell us about the footage: required textarea, name=message
+- _gotcha: hidden honeypot field for basic spam filtering
+
+Inquiry options:
+- Complete Reel Package
+- Wedding / Marriage
+- Birthday
+- Engagement
+- Anniversary
+- Corporate Event
+- Party
+- Wedding Reel
+- Birthday Reel
+- Engagement Reel
+- Party Reel
+- Corporate Event Reel
+- College / Cultural Reel
+- Instagram Reel Editing
+- Micro Reel Task
+- Other Reel Requirement
+
+Formspree endpoint:
+https://formspree.io/f/xpqkdnqj
+
+Submission behavior must be preserved:
+- Prevent default navigation
+- POST FormData with Accept: application/json
+- Show Sending... and disable submit during request
+- Reset form after success
+- Show success state
+- Show server error state
+- Show network error state
+
+No contact email, phone number, location, social URL or other business fact should be invented in the UI. The Formspree dashboard controls destination email and notifications.
+
+Footer
+------
+Brand line: Event reels. Short-form stories.
+Navigation includes Home, Events, Services, Moments and Contact. Do not add invented social accounts or contact details.
+
+Responsive requirements
+-----------------------
+Mobile is an intentional layout, not a squeezed desktop version. Verify:
+- No horizontal overflow
+- Hero text fits and remains readable
+- Mobile drawer is usable and accessible
+- Buttons have touch-sized targets
+- Form fields and option pills wrap cleanly
+- Event and moments images crop without breaking content
+- Footer stacks cleanly
+
+Desktop uses large editorial spacing, two-column content where useful, image grids and five-column process layout.
+
+Accessibility
+-------------
+Preserve semantic sections, heading hierarchy, labels, required inputs, aria-labels, aria-expanded, aria-controls, aria-hidden for decorative content, visible focus states and status messages with role=status.
+
+Motion
+------
+Framer Motion provides restrained fade, slide, stagger and image-scale animations. Respect prefers-reduced-motion in index.css. Do not make every element bounce or use constant distracting loops.
+
+SEO
+---
+Current title: CRIZAL & Co. | Events, Experiences & Creative Services
+Description: CRIZAL & Co. creates memorable events, creative content and digital campaigns for celebrations, brands and communities.
+Open Graph title and description are present in index.html.
+
+Rules for future AI changes
+---------------------------
+1. Preserve React, Vite, Tailwind, Framer Motion and JSX.
+2. Preserve the reels-only business identity.
+3. Do not reintroduce cloud, SaaS, event-planning, general digital-marketing or website-delivery messaging.
+4. Keep micro reel tasks visible and conversion-friendly.
+5. Preserve the Formspree endpoint and all submission states.
+6. Keep content arrays in src/data.js.
+7. Reuse existing shared CSS classes and custom icons.
+8. Do not invent business claims, client work, contact details, locations, awards, reviews or statistics.
+9. Keep image placeholders clearly non-claimed and easy to replace with real assets.
+10. Preserve mobile, tablet and desktop layouts.
+11. Run npm run build after code changes.
+12. Do not commit node_modules or dist.

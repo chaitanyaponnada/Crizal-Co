@@ -1,54 +1,15 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import SectionHeading from './SectionHeading';
-import { CodeIcon, CloudIcon, ContentIcon, SparkIcon } from './Icons';
-import { services } from '../data';
-
-const iconMap = {
-  code: CodeIcon,
-  cloud: CloudIcon,
-  content: ContentIcon,
-  spark: SparkIcon,
-};
+import { eventCategories } from '../data';
 
 export default function Services() {
   return (
-    <section id="services" className="section-shell">
-      <div className="section-container">
-        <SectionHeading
-          eyebrow="Services"
-          title="Everything you need to launch with confidence."
-          copy="From fast website builds to consistent social content, we keep your digital presence modern, active, and growth-ready."
-        />
-
-        <div className="mt-8 sm:mt-12 grid gap-4 sm:gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
-          {services.map((service, index) => {
-            const Icon = iconMap[service.icon];
-            return (
-              <motion.article
-                key={service.title}
-                initial={{ opacity: 0, y: 18 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.22 }}
-                transition={{ duration: 0.55, delay: index * 0.08 }}
-                whileHover={{ y: -6, scale: 1.01 }}
-                className="glass-panel group rounded-[18px] sm:rounded-[22px] p-4 sm:p-6 transition duration-300 ease-out hover:shadow-[0_20px_40px_rgba(15,23,42,0.08)] dark:hover:shadow-[0_20px_40px_rgba(0,0,0,0.22)] min-h-fit"
-              >
-                <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[var(--accent-soft)] text-[var(--accent)] transition duration-300 group-hover:scale-105 group-hover:bg-blue-500/15">
-                  <Icon />
-                </div>
-                <h3 className="mt-5 text-xl font-medium tracking-[-0.03em] text-slate-950 dark:text-slate-100">
-                  {service.title}
-                </h3>
-                <p className="mt-3 text-sm font-normal leading-7 text-slate-500 dark:text-slate-400">
-                  {service.description}
-                </p>
-                <p className="mt-4 text-sm font-normal leading-7 text-slate-400 dark:text-slate-500">
-                  {service.detail}
-                </p>
-              </motion.article>
-            );
-          })}
+    <section className="section-shell bg-[var(--ivory)]">
+      <div className="section-container grid gap-12 lg:grid-cols-[0.5fr_1.5fr] lg:gap-20">
+        <SectionHeading eyebrow="What we do" title="One reel for every kind of celebration." copy="We take the footage from your event and turn the feeling, movement and details into a polished short-form story." />
+        <div className="grid gap-0 border-t border-[var(--line)] sm:grid-cols-2">
+          {eventCategories.slice(0, 4).map((event, index) => <motion.a href="#events" key={event.title} initial={{ opacity: 0, y: index % 2 === 0 ? 28 : -28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.25 }} transition={{ duration: 0.65, ease: 'easeOut', delay: index * 0.08 }} className="service-line group border-b border-[var(--line)] py-7"><span className="text-xs text-[var(--wine)]">0{index + 1}</span><span className="font-serif text-2xl">{event.title}</span><span className="service-arrow" aria-hidden="true">↗</span><p>{event.description}</p></motion.a>)}
         </div>
       </div>
     </section>
