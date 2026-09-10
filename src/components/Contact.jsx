@@ -114,6 +114,9 @@ export default function Contact() {
             <div className="form-section-label">
               What are you promoting? / ఏమి promote చేయాలి?
             </div>
+            <p className="-mt-2 mb-5 text-xs text-[var(--muted)]">
+              The remaining details are optional - submit them only if you want to share them.
+            </p>
             <div className="form-grid">
               <label>
                 Category
@@ -200,7 +203,6 @@ export default function Contact() {
                 className={`${fieldClass} min-h-32`}
                 name="message"
                 placeholder="Tell us about your event, business, brand or promotion..."
-                required
               />
             </label>
             {submitStatus.message ? (

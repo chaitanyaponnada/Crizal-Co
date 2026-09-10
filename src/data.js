@@ -70,6 +70,13 @@ export const businessCategories = [
   'Creators, artists and professionals',
 ];
 
+export const socialProfiles = [
+  { name: 'Rajahmundry Radio', url: 'https://www.instagram.com/rajahmundry_radio' },
+  { name: 'Magna Hospital', url: 'https://www.instagram.com/dr.parvatha_vardhini_chandana' },
+  { name: 'Srikanya Restaurant', url: 'https://www.instagram.com/srikanyagrandrjy' },
+  { name: 'Prakruthi Dairy', url: 'https://www.instagram.com/prakruthidairy' },
+];
+
 export const microTasks = [
   'One wedding reel',
   'One birthday reel',
