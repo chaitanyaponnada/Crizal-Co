@@ -15,7 +15,7 @@ export default function Contact() {
     setSubmitStatus({ type: "", message: "" });
     const form = event.currentTarget;
     try {
-      const response = await fetch("https://formspree.io/f/xpqkdnqj", {
+      const response = await fetch("https://formspree.io/f/mzebodwd", {
         method: "POST",
         body: new FormData(form),
         headers: { Accept: "application/json" },
