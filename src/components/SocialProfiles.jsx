@@ -24,15 +24,14 @@ export default function SocialProfiles() {
         </motion.div>
 
         <div className="mt-14 grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-end lg:gap-16">
-          <div className="relative aspect-[4/3] overflow-hidden sm:aspect-[16/9]">
+          <div className="relative flex min-h-[22rem] items-center justify-center overflow-hidden bg-white/[0.03] px-6 py-10 sm:min-h-[30rem] lg:min-h-[34rem]">
             <AnimatePresence mode="wait">
-              <motion.img key={activeProfile.url} src={activeProfile.image} alt={`${activeProfile.name} visual`} initial={{ opacity: 0, scale: 1.06 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.7 }} className="absolute inset-0 h-full w-full object-cover" />
+              <motion.img key={activeProfile.url} src={activeProfile.image} alt={`${activeProfile.name} visual`} initial={{ opacity: 0, scale: 0.88 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.7 }} className="relative z-10 aspect-square h-[clamp(15rem,42vw,27rem)] w-[clamp(15rem,42vw,27rem)] rounded-full border-4 border-[var(--gold)]/70 object-cover p-2 shadow-[0_0_0_10px_rgba(200,168,107,0.12),0_24px_80px_rgba(0,0,0,0.35)]" />
             </AnimatePresence>
-            <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/5 to-transparent" />
-            <div className="absolute bottom-6 left-6 right-6 flex items-end justify-between gap-4 sm:bottom-8 sm:left-8 sm:right-8">
-              <div>
+            <div className="absolute inset-x-0 bottom-5 z-20 flex items-end justify-between gap-4 px-6 sm:bottom-7 sm:px-8">
+              <div className="min-w-0">
                 <p className="text-xs font-bold uppercase tracking-[0.2em] text-[var(--gold)]">Featured profile</p>
-                <p className="mt-2 font-serif text-3xl text-white sm:text-5xl">{activeProfile.name}</p>
+                <p className="mt-2 truncate font-serif text-2xl text-white sm:text-4xl">{activeProfile.name}</p>
               </div>
               <a href={activeProfile.url} target="_blank" rel="noopener noreferrer" className="button button-light shrink-0">Visit Instagram <span aria-hidden="true">↗</span></a>
             </div>
