@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import SocialProfiles from './components/SocialProfiles';
 import BrandIntro from './components/BrandIntro';
 import CreativeServices from './components/CreativeServices';
 import DigitalMarketing from './components/DigitalMarketing';
@@ -66,6 +67,7 @@ export default function App() {
 
       <main>
         <Hero onJump={handleNavigate} />
+        <SocialProfiles />
         <BrandIntro />
         <CreativeServices />
         <DigitalMarketing />

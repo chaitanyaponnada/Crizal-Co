@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { businessCategories, marketingServices, socialProfiles } from '../data';
+import { businessCategories, marketingServices } from '../data';
 
 export default function DigitalMarketing() {
   return (
@@ -23,12 +23,6 @@ export default function DigitalMarketing() {
             <div className="eyebrow">Businesses we can support</div>
             <div className="mt-5 flex flex-wrap gap-2">
               {businessCategories.map((business) => <span key={business} className="border border-[var(--line)] px-3 py-2 text-xs font-medium text-[var(--muted)]">{business}</span>)}
-            </div>
-            <div className="mt-8 border-t border-[var(--line)] pt-6">
-              <div className="eyebrow">Social profiles</div>
-              <div className="mt-5 flex flex-wrap gap-2">
-                {socialProfiles.map((profile) => <a key={profile.url} href={profile.url} target="_blank" rel="noopener noreferrer" className="border border-[var(--line)] px-3 py-2 text-xs font-medium text-[var(--muted)] transition-colors hover:border-[var(--wine)] hover:text-[var(--wine)]">{profile.name}</a>)}
-              </div>
             </div>
           </div>
         </div>
