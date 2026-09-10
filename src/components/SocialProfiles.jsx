@@ -24,16 +24,16 @@ export default function SocialProfiles() {
         </motion.div>
 
         <div className="mt-14 grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-end lg:gap-16">
-          <div className="relative flex min-h-[22rem] items-center justify-center overflow-hidden bg-white/[0.03] px-6 py-10 sm:min-h-[30rem] lg:min-h-[34rem]">
+          <div className="relative flex min-h-[25rem] flex-col items-center justify-center overflow-hidden bg-white/[0.03] px-5 py-8 sm:min-h-[30rem] sm:px-6 sm:py-10 lg:min-h-[34rem]">
             <AnimatePresence mode="wait">
               <motion.img key={activeProfile.url} src={activeProfile.image} alt={`${activeProfile.name} visual`} initial={{ opacity: 0, scale: 0.88 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.7 }} className="relative z-10 aspect-square h-[clamp(15rem,42vw,27rem)] w-[clamp(15rem,42vw,27rem)] rounded-full border-4 border-[var(--gold)]/70 object-cover p-2 shadow-[0_0_0_10px_rgba(200,168,107,0.12),0_24px_80px_rgba(0,0,0,0.35)]" />
             </AnimatePresence>
-            <div className="absolute inset-x-0 bottom-5 z-20 flex items-end justify-between gap-4 px-6 sm:bottom-7 sm:px-8">
+            <div className="relative z-20 mt-6 flex w-full items-end justify-between gap-4 sm:absolute sm:inset-x-0 sm:bottom-5 sm:mt-0 sm:px-6 lg:bottom-7 lg:px-8">
               <div className="min-w-0">
                 <p className="text-xs font-bold uppercase tracking-[0.2em] text-[var(--gold)]">Featured profile</p>
                 <p className="mt-2 truncate font-serif text-2xl text-white sm:text-4xl">{activeProfile.name}</p>
               </div>
-              <a href={activeProfile.url} target="_blank" rel="noopener noreferrer" className="button button-light shrink-0">Visit Instagram <span aria-hidden="true">↗</span></a>
+              <a href={activeProfile.url} target="_blank" rel="noopener noreferrer" className="button button-light shrink-0 px-3 text-[0.62rem] sm:px-5 sm:text-xs">Visit Instagram <span aria-hidden="true">↗</span></a>
             </div>
           </div>
 
